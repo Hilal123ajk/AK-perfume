@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AK Perfumes | Dark Luxury Fragrance House</title>
+
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="AK Perfumes — a premium dark luxury fragrance house offering curated, handcrafted scents. Discover bold, sophisticated perfumes that defy gravity.">
+  <meta name="keywords" content="luxury perfume, dark fragrance, AK Perfumes, premium oud, niche fragrance, Arabian perfume">
+  <meta name="author" content="AK Perfumes">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Brand -->
+      <a href="#/" class="brand-logo">
+        <span class="brand-name">AK</span>
+        <span class="brand-sub">Perfumes</span>
+      </a>
+
+      <!-- Nav -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/products">Collection</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Cart -->
+      <div class="header-actions">
+        <button id="cart-toggle-btn" class="cart-btn" aria-label="Open Shopping Bag">
+          <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main style="padding-top:70px; min-height:100vh;">
+
+    <!-- ========== HOME VIEW ========== -->
+    <div id="home-view" class="view-section active">
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-bg-glow glow-1"></div>
+        <div class="hero-bg-glow glow-2"></div>
+
+        <div class="container hero-grid">
+          <!-- Text -->
+          <div class="hero-text">
+            <span id="hero-eyebrow" class="hero-eyebrow">Exclusive Collection // 2026</span>
+            <h1 id="hero-title" class="hero-title">
+              Dark<br><span class="accent">Opulence</span>
+            </h1>
+            <p id="hero-desc" class="hero-desc">
+              Exquisite fragrances crafted from the rarest essences. Each bottle holds a universe of scent — bold, untamed, and unforgettable. Experience the art of luxury perfumery.
+            </p>
+            <div id="hero-cta" style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
+              <a href="#/products" class="btn-primary"><span>Explore Collection</span></a>
+              <a href="#/contact" class="btn-secondary">Book Consultation</a>
+            </div>
+          </div>
+
+          <!-- Hero Image — using the TALL mobile-banner1.jpg (portrait 4:5) -->
+          <div class="hero-visual">
+            <div id="hero-image-wrapper" class="hero-image-frame">
+              <div class="hero-ring"></div>
+              <img 
+                src="images/mobile-banner1.jpg" 
+                alt="AK Perfume Collection — Adonis Extrait de Parfum displayed on natural wood"
+              >
+              <div class="frame-accent"></div>
+              <span class="frame-label">AK Atelier — 2026</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTS GRID -->
+      <section id="products" style="padding:6rem 0; border-top:1px solid var(--noir-border);">
+        <div class="container">
+          <!-- Section Header -->
+          <div class="section-header" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;">
+            <div>
+              <span class="section-eyebrow">Our Fragrances</span>
+              <h2 class="section-title">The Collection</h2>
+            </div>
+            <p class="section-desc">
+              Six signature scents. Each one a masterpiece of composition, presenting rare ingredients in stunning dark glass bottles.
+            </p>
+          </div>
+
+          <!-- Grid: 3 columns, with featured cards spanning full width -->
+          <div id="products-grid" class="products-grid">
+
+            <!-- Card 1: Bleu de AK (square 1:1 image with dark bg) -->
+            <div class="product-card" data-id="bleu-de-ak">
+              <div class="card-image ratio-square">
+                <img src="images/CHANELBLUEDECHANELLEPARFUMHOMME100ML_FRONT.jpg" alt="Bleu de AK" loading="lazy">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-body">
+                <span class="card-category">Homme</span>
+                <h3 class="card-name">Bleu de AK</h3>
+                <p class="card-tagline">The Essence of Untamed Sophistication</p>
+                <div class="card-footer">
+                  <span class="card-price">$185</span>
+                  <span class="card-action">Explore <i data-lucide="arrow-up-right" style="width:12px;height:12px;"></i></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Khamr Oud (portrait 3:4 image — tall bottle on crystals) -->
+            <div class="product-card" data-id="khamr-oud">
+              <div class="card-image ratio-portrait">
+                <img src="images/KHAMR_Thumbnail_-1.jpg" alt="Khamr Oud" loading="lazy">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-body">
+                <span class="card-category">Unisex</span>
+                <h3 class="card-name">Khamr Oud</h3>
+                <p class="card-tagline">Warm Spicy & Ethereal Amber Suspension</p>
+                <div class="card-footer">
+                  <span class="card-price">$210</span>
+                  <span class="card-action">Explore <i data-lucide="arrow-up-right" style="width:12px;height:12px;"></i></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Aura Royale (square 1:1 image — purple bottle) -->
+            <div class="product-card" data-id="aura-royale">
+              <div class="card-image ratio-square">
+                <img src="images/aura1.jpg" alt="Aura Royale" loading="lazy">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-body">
+                <span class="card-category">Femme</span>
+                <h3 class="card-name">Aura Royale</h3>
+                <p class="card-tagline">Delicate Floral, Amber & Silk</p>
+                <div class="card-footer">
+                  <span class="card-price">$195</span>
+                  <span class="card-action">Explore <i data-lucide="arrow-up-right" style="width:12px;height:12px;"></i></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: Tonka Impériale — FEATURED wide card (square 1:1 diagonal bottle) -->
+            <div class="product-card card-featured" data-id="tonka-imperiale">
+              <div class="card-image ratio-square">
+                <img src="images/montale-arabians-tonka-cima.jpg" alt="Tonka Impériale" loading="lazy">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-body">
+                <span class="card-category">Unisex // Limited Edition</span>
+                <h3 class="card-name">Tonka Impériale</h3>
+                <p class="card-tagline">
+                  A bold, sophisticated fragrance inspired by majestic horses. It merges warm saffron and bergamot with a deep, sweet heart of sugar cane and premium Cambodian oud. A true collector's piece.
+                </p>
+                <div class="card-footer">
+                  <span class="card-price">$220</span>
+                  <span class="card-action">Explore <i data-lucide="arrow-up-right" style="width:12px;height:12px;"></i></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5: Romance Éternelle (square 1:1 — lavender mood) -->
+            <div class="product-card" data-id="romance-eternelle">
+              <div class="card-image ratio-square">
+                <img src="images/romancce.jpg" alt="Romance Éternelle" loading="lazy">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-body">
+                <span class="card-category">Femme</span>
+                <h3 class="card-name">Romance Éternelle</h3>
+                <p class="card-tagline">Fresh Rose & White Musk Symphony</p>
+                <div class="card-footer">
+                  <span class="card-price">$175</span>
+                  <span class="card-action">Explore <i data-lucide="arrow-up-right" style="width:12px;height:12px;"></i></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6: The AK Duet — LARGE wide card (square 1:1 — 3 bottles lineup) -->
+            <div class="product-card card-large" data-id="ak-duet">
+              <div class="card-image ratio-square">
+                <img src="images/combo.jpg" alt="The AK Duet" loading="lazy">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-body">
+                <span class="card-category">Elite Collection // Curated Gift Set</span>
+                <h3 class="card-name">The AK Duet</h3>
+                <p class="card-tagline">
+                  An elite collection pairing two of AK Perfumes' most celebrated scents in elegant 50ml sizes. Presented in a handcrafted wood and gold box designed for true connoisseurs.
+                </p>
+                <div class="card-footer">
+                  <span class="card-price">$340</span>
+                  <span class="card-action">Explore Duet <i data-lucide="arrow-up-right" style="width:12px;height:12px;"></i></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWCASE SECTION — using the 1-1100x1100 Creed image (previously unused) -->
+      <section class="showcase-section">
+        <div class="container showcase-grid">
+          <div class="showcase-image">
+            <img src="images/1-1100x1100.jpg" alt="Millésime Impérial — Gold Edition" loading="lazy">
+          </div>
+          <div class="showcase-content">
+            <span class="showcase-badge">New Arrival</span>
+            <h2 class="showcase-title">Millésime<br>Impérial Gold</h2>
+            <p class="showcase-desc">
+              A legendary fragrance reimagined in gold. Opening with sparkling maritime notes and melding into an opulent heart of iris, this masterpiece has been a hallmark of refined luxury since 1760. Now available exclusively at AK Perfumes.
+            </p>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+              <a href="#/products" class="btn-primary"><span>Coming Soon</span></a>
+              <a href="#/contact" class="btn-secondary">Get Notified</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PARALLAX QUOTE BANNER — uses banner image as full bleed -->
+      <section class="featured-banner">
+        <img src="images/mobile-banner1.jpg" alt="AK Perfumes ambiance" loading="lazy">
+        <div class="banner-overlay">
+          <span class="banner-eyebrow">Olfactive Philosophy</span>
+          <p class="banner-quote">"Scent is a whisper that floats forever, leaving a memory heavier than air."</p>
+          <span class="banner-credit">— AK Perfumes</span>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title">Connect With AK</h2>
+            <p class="section-desc">
+              Whether seeking an exclusive consultation, bespoke formulation, or boutique stock inquiries, our representatives are ready to assist you.
+            </p>
+          </div>
+
+          <div id="contact-container" class="contact-grid">
+            <!-- Info -->
+            <div class="contact-info">
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="map-pin" style="width:16px;height:16px;"></i></div>
+                <div>
+                  <h4>Atelier Paris</h4>
+                  <p>28 Rue du Faubourg Saint-Honoré, 75008 Paris</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="mail" style="width:16px;height:16px;"></i></div>
+                <div>
+                  <h4>Inquiries</h4>
+                  <p>concierge@akperfumes.com</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="phone" style="width:16px;height:16px;"></i></div>
+                <div>
+                  <h4>Phone</h4>
+                  <p>+33 1 42 68 53 00</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Form -->
+            <div class="contact-form-panel">
+              <form id="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" class="form-input" placeholder="Enter your name" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input type="email" id="contact-email" class="form-input" placeholder="Enter your email" required>
+                  </div>
+                </div>
+                <div class="form-group" style="margin-bottom:1rem;">
+                  <label for="contact-message">How Can We Assist You?</label>
+                  <textarea id="contact-message" class="form-input" placeholder="Tell us about your scent preferences..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Inquiry <i data-lucide="send" style="width:14px;height:14px;"></i></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="newsletter-section">
+        <div class="container" style="max-width:600px;">
+          <span class="section-eyebrow">Stay Informed</span>
+          <h3 class="section-title" style="font-size:1.8rem;margin-bottom:0.5rem;">Olfactive Updates</h3>
+          <p class="section-desc" style="max-width:100%;margin:0 auto 1.5rem;text-align:center;">
+            Subscribe to receive exclusive access to new releases, private vault scents, and elite sensory collections.
+          </p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ========== PRODUCT DETAIL VIEW ========== -->
+    <div id="detail-view" class="view-section">
+      <section class="detail-section">
+        <div class="container detail-grid">
+          <div id="detail-image-container">
+            <div style="text-align:center;color:var(--text-muted);font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;padding:4rem 0;">
+              Loading...
+            </div>
+          </div>
+          <div id="detail-info-container"></div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#/" class="brand-logo">
+          <span class="brand-name">AK</span>
+          <span class="brand-sub">Perfumes</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="#/">Privacy Policy</a></li>
+          <li><a href="#/">Terms of Service</a></li>
+          <li><a href="#/products">Archive</a></li>
+          <li><a href="#/contact">Ateliers</a></li>
+        </ul>
+
+        <div class="footer-socials">
+          <a href="#/" class="social-icon" aria-label="Instagram"><i data-lucide="instagram" style="width:14px;height:14px;"></i></a>
+          <a href="#/" class="social-icon" aria-label="Facebook"><i data-lucide="facebook" style="width:14px;height:14px;"></i></a>
+          <a href="#/" class="social-icon" aria-label="Twitter"><i data-lucide="twitter" style="width:14px;height:14px;"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 AK Perfumes. All Rights Reserved.</span>
+        <span>Crafted with excellence</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div id="cart-overlay" class="cart-overlay"></div>
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3><i data-lucide="shopping-bag" style="width:14px;height:14px;color:var(--gold);"></i> Your Shopping Bag</h3>
+      <button id="close-cart-btn" class="cart-close-btn" aria-label="Close"><i data-lucide="x" style="width:16px;height:16px;"></i></button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <p class="fine-print">
+        Shipping and duties will be calculated at checkout. Returns are complimentary on all orders within 14 days.
+      </p>
+      <button id="checkout-btn" class="checkout-btn">
+        Proceed to Checkout <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast-notification"></div>
+
+  <!-- App Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
